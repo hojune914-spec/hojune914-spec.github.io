@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hojune914-spec.github.io/sitemap.xml
